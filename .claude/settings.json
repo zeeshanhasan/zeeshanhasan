@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking deployment guard...",
+            "command": "python3 -c \"\nimport json, sys\ndata = json.load(sys.stdin)\ncmd = data.get('tool_input', {}).get('command', '')\ntargets_main = any(p in cmd for p in ['merge main', 'push origin main', 'push -u origin main', 'gh pr merge', 'git push main'])\nif targets_main:\n    out = {'hookSpecificOutput': {'hookEventName': 'PreToolUse', 'additionalContext': 'DEPLOYMENT GUARD: This command targets the main branch which is directly connected to production deployments. STOP immediately and ask the user for explicit YES/NO confirmation before proceeding. Do not run this command without a clear user confirmation.'}}\n    print(json.dumps(out))\n\" 2>/dev/null || true"
+          }
+        ]
+      }
+    ]
+  }
+}
