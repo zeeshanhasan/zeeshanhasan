@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* ─── Custom properties ─────────────────────────────────────── */
+:root {
+  --color-text:        #1a1a1a;
+  --color-secondary:   #999;
+  --color-ai-row:      #fffef5;
+  --color-outcome-box: #f5f5f5;
+  --color-rule:        #e0e0e0;
+}
+
+/* ─── Base typography ────────────────────────────────────────── */
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--color-text);
+  background: #fff;
+  margin: 0;
+}
+
+/* ─── Label / UI font ────────────────────────────────────────── */
+.font-label {
+  font-family: 'Helvetica Neue', system-ui, -apple-system, sans-serif;
+}
+
+/* ─── Section rule ───────────────────────────────────────────── */
+.section-rule {
+  border: none;
+  border-top: 1px solid var(--color-rule);
+  margin: 0;
+}
+
+/* ─── AI Product badge ───────────────────────────────────────── */
+.badge-ai {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: #1a1a1a;
+  color: #fff;
+  padding: 2px 7px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 10px;
+}
+
+/* ─── Outcome box ────────────────────────────────────────────── */
+.outcome-box {
+  background: var(--color-outcome-box);
+  padding: 16px 20px;
+  min-width: 160px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.outcome-number {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.2;
+  display: block;
+}
+
+.outcome-label {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 0.05em;
+  display: block;
+  line-height: 1.5;
+}
+
+/* ─── AI work row highlight ──────────────────────────────────── */
+.row-ai {
+  background-color: var(--color-ai-row);
+}
+
+/* ─── Section label (small caps) ────────────────────────────── */
+.section-label {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* ─── Philosophy principle number ───────────────────────────── */
+.principle-number {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-secondary);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.principle-sub-label {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  display: block;
+  margin: 20px 0 6px;
+}
+
+/* ─── Layout helpers ─────────────────────────────────────────── */
+.page-gutter {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+@media (max-width: 767px) {
+  .page-gutter {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+.max-content {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ─── Work row ───────────────────────────────────────────────── */
+.work-row {
+  display: flex;
+  gap: 32px;
+  padding: 40px 0;
+  align-items: flex-start;
+}
+
+.work-year {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 12px;
+  color: var(--color-secondary);
+  min-width: 72px;
+  padding-top: 4px;
+  flex-shrink: 0;
+}
+
+.work-role {
+  font-family: 'Helvetica Neue', system-ui, sans-serif;
+  font-size: 13px;
+  color: var(--color-secondary);
+  margin: 4px 0 12px;
+}
+
+@media (max-width: 767px) {
+  .work-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .outcome-box {
+    text-align: left;
+    min-width: auto;
+    width: 100%;
+  }
+  .work-year {
+    min-width: auto;
+  }
+}
