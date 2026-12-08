@@ -2,9 +2,16 @@
 
 **I solve product problems that compound.**
 
-Product leader with 20+ years across PropTech, e-commerce, classifieds, broker marketplaces and AI, based in Lahore. I've led teams of 4 to 38 across product, engineering, ML, QA and design.
+Building [tofo](https://tofoapp.com) and shipping AI and Shopify products. Product leader with 20+ years across PropTech, e-commerce, classifieds, broker marketplaces and AI, based in Lahore. I've led teams of 4 to 38 across product, engineering, ML, QA and design.
 
 *Eye of a designer. Brain of an engineer. Words of a diplomat.*
+
+### What I'm building now
+
+- **[Tofo AI](https://tofoapp.com)**: an AI agent for business websites that answers customer questions and recommends the right products and services from the business's own information.
+- **[Employee Perks](https://perks.tofoapp.com)**: a Shopify app that gives partner companies' employees automatic discounts, employee prices and employee-only products. They sign in with a work email and the discount applies at checkout, no codes needed.
+- **Prept**: a career app for job matches, applications, interview prep, voice debriefs and tailored CVs. I'm leading product and UX, and building the iOS and Android apps in React Native and Expo.
+- **Forward-deployed engineer for an e-commerce brand**: custom Shopify apps for the brand's operations and customer refill reminders.
 
 ### Selected work
 
